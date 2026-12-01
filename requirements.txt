@@ -1,0 +1,7 @@
+# Dependencies for the CSV point-cloud viewers.
+numpy
+open3d
+matplotlib
+
+# ROS 2 dependencies for capture.py (rclpy, rosbag2_py, sensor_msgs_py)
+# are provided by the ROS 2 installation; source its setup.bash before use.
